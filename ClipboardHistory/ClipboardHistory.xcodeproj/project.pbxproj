@@ -12,6 +12,7 @@
 		1A0000000000000000000003 /* ClipboardItem.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2A0000000000000000000003 /* ClipboardItem.swift */; };
 		1A0000000000000000000004 /* ClipboardManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2A0000000000000000000004 /* ClipboardManager.swift */; };
 		1A0000000000000000000005 /* StorageManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2A0000000000000000000005 /* StorageManager.swift */; };
+		1A0000000000000000000006 /* main.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2A0000000000000000000011 /* main.swift */; };
 		1A0000000000000000000007 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 2A0000000000000000000007 /* Assets.xcassets */; };
 /* End PBXBuildFile section */
 
@@ -25,6 +26,7 @@
 		2A0000000000000000000008 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
 		2A0000000000000000000009 /* ClipboardHistory.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = ClipboardHistory.entitlements; sourceTree = "<group>"; };
 		2A0000000000000000000010 /* ClipboardHistory.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = ClipboardHistory.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		2A0000000000000000000011 /* main.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = main.swift; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -49,6 +51,7 @@
 		4A0000000000000000000002 /* ClipboardHistory */ = {
 			isa = PBXGroup;
 			children = (
+				2A0000000000000000000011 /* main.swift */,
 				2A0000000000000000000001 /* AppDelegate.swift */,
 				2A0000000000000000000002 /* ViewController.swift */,
 				2A0000000000000000000003 /* ClipboardItem.swift */,
@@ -139,6 +142,7 @@
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				1A0000000000000000000006 /* main.swift in Sources */,
 				1A0000000000000000000001 /* AppDelegate.swift in Sources */,
 				1A0000000000000000000002 /* ViewController.swift in Sources */,
 				1A0000000000000000000003 /* ClipboardItem.swift in Sources */,
